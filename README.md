@@ -156,16 +156,30 @@ Proved by exhaustive search with independent cross-checks, or by hand with parts
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/mirror-inverse-trees"><img src="assets/mirror-inverse.svg" width="100%" alt="Why some tree series invert to their own mirror image"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/mirror-inverse-trees">Why some tree series invert to their own mirror image</a></b><br>
+Count plane trees in which an only child is a leaf: F = x + x² + x³ + 3x⁴ + ⋯. Stanley observed that F inverts to −F(−x) and asked why. The general answer is Parker's Inversion Theorem (1993), specialised, written out here as one sign-reversing involution for every F = x + φ(xF). New: a bijection showing Stanley's trees are the large Schröder case, a combinatorial proof of Somos's identity.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/mirror-inverse-trees/paper">paper</a> · The involution and the Schröder records in Lean 4; two programs sharing no code, all objects to size 11</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/internal-triangles-bijection"><img src="assets/internal-triangles.svg" width="100%" alt="Internal triangles in triangulations of a polygon"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/internal-triangles-bijection">Internal triangles in triangulations of a polygon</a></b><br>
+A triangle is internal if no side lies on the boundary. Over all triangulations of the (n + 2)-gon there are 2·C(2n − 3, n − 4) of them, and Stanley asks for a direct bijective proof. One is implicit in Dershowitz and Zaks (1989), specialised here for the first time; this note gives a different one on the polygon itself, matching each marked triangulation with a word of n − 4 U's and n + 1 D's.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/internal-triangles-bijection/paper">paper</a> · The bijection on binary trees in Lean 4; two programs sharing no code, every triangulation to n = 12</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations"><img src="assets/prism-colourings.svg" width="100%" alt="Colouring and orienting the prism"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations">Colouring and orienting the prism</a></b><br>
 The prism C_n × K_2 has (q² − 3q + 3)ⁿ + (q − 1)(3 − q)ⁿ + (q − 1)(1 − q)ⁿ + q² − 3q + 1 proper colourings and 7ⁿ − 2·4ⁿ − 2ⁿ⁺¹ + 5 acyclic orientations, classical formulas from a recurrence. Stanley asks for direct proofs. Here are both: an orientation is acyclic exactly when it has no directed square and no winding cycle, counted through rings and blocks; colourings by inclusion-exclusion at each gap.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations/paper">paper</a> · The whole note in Lean 4; two programs sharing no code, all orientations to n = 7</sub></p>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations/verify">code</a> · The whole note in Lean 4; two programs sharing no code, all orientations to n = 7</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/factorial-tree-digraphs"><img src="assets/factorial-tree.svg" width="100%" alt="The factorial tree and digraphs of paths and cycles"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/factorial-tree-digraphs">The factorial tree and digraphs of paths and cycles</a></b><br>
 In the factorial tree each child adds q times an ancestor's label to its parent's. Stanley's exercise: the labels at height n sum to the digraphs on n vertices made of paths and cycles, q per path, and he asks for a direct proof. Here is a bijection: read each label as walks down the tree, and each jump starts a path; the cycles come along too.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/factorial-tree-digraphs/paper">paper</a> · The whole proof in Lean 4; two programs sharing no code, every object to n = 8</sub></p>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/factorial-tree-digraphs/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/factorial-tree-digraphs/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/factorial-tree-digraphs/verify">code</a> · The whole proof in Lean 4; two programs sharing no code, every object to n = 8</sub></p>
 </td>
 </tr>
 <tr>
