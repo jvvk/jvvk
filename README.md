@@ -9,6 +9,20 @@ Each result is checked end to end in Lean 4.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/stick-breaking-uniqueness"><img src="assets/stick-breaking.svg" width="100%" alt="Breaking a stick evenly: the greedy assumption is not needed"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/stick-breaking-uniqueness">Breaking a stick evenly: the greedy assumption is not needed</a></b><br>
+Break a stick again and again, keeping the pieces as even as possible at every step. De Bruijn and Erdős found the sharp constants and the sequence log₂(2n − 1) mod 1 that meets them strictly; Brethouwer, Buijsrogge and Fokkink proved it unique among eventually greedy sequences and asked whether that assumption can go. It can: the bounds pin the sticks present after N points to the N-th to (2N−1)-th to be broken, which forces the greedy tree from the first break.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/stick-breaking-uniqueness/paper">paper</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/backjumping-counterexample"><img src="assets/backjumping.svg" width="100%" alt="Searching the easy place last: backjumping in search and rescue games"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/backjumping-counterexample">Searching the easy place last: backjumping in search and rescue games</a></b><br>
+A Searcher visits locations one at a time, every visit must succeed, and a Hider picks the target. Brethouwer and Fokkink conjectured that with negatively correlated visits some optimal search backjumps, always moving to an unvisited part of the tree. False: on five locations no optimal search ever backjumps, because the easy location is best visited late and backjumping forces it into the first two visits.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/backjumping-counterexample/paper">paper</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/triangular-pentagonal-chains"><img src="assets/trichains.svg" width="100%" alt="Triangular chains, for every n"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/triangular-pentagonal-chains">Triangular chains, for every n</a></b><br>
 1, 2, …, n can be lined up so that neighbours sum to triangular numbers for n = 2 and every n ≥ 9, and closed into a loop for n ≥ 12 except 14; the pentagonal analogue too. Berlekamp and Guy asked for proofs.<br>
