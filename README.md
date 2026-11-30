@@ -39,7 +39,7 @@ Erdős and Graham asked whether every finite colouring of the plane has a colour
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/quiz-show-ratio"><img src="assets/quiz-show.svg" width="100%" alt="The quiz show bound only gets better"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/quiz-show-ratio">The quiz show bound only gets better</a></b><br>
-A quiz show host splits a main pot and a consolation pot among the questions; the contestant picks the order and stops at her first wrong answer. Yao, Lidbetter and Baykal-Gürsoy gave an explicit bound vₖ on the value v and conjectured from numerical examples that v / vₖ never decreases as the main pot grows. True for every number of questions: the contestant's problem is planar, v and v_k are support functions of two nested polygons, and the best point of the smaller one never lies steeper than the best corner of the larger.<br>
+A quiz show host splits a main pot and a consolation pot among the questions; the contestant picks the order and stops at her first wrong answer. Yao, Lidbetter and Baykal-Gürsoy gave an explicit bound vₖ on the value v and conjectured from numerical examples that v / vₖ never decreases as the main pot grows. True for every number of questions: the contestant's problem is planar, v and vₖ are support functions of two nested polygons, and the best point of the smaller one never lies steeper than the best corner of the larger.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/quiz-show-ratio/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/quiz-show-ratio/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/quiz-show-ratio/verify">code</a></sub></p>
 </td>
 <td width="50%" valign="top">
@@ -251,7 +251,7 @@ A patroller visits a location m times per cycle; an attacker arrives at random a
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations"><img src="assets/prism-colourings.svg" width="100%" alt="Colouring and orienting the prism"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations">Colouring and orienting the prism</a></b><br>
-The prism C_n × K_2 has (q² − 3q + 3)ⁿ + (q − 1)(3 − q)ⁿ + (q − 1)(1 − q)ⁿ + q² − 3q + 1 proper colourings and 7ⁿ − 2·4ⁿ − 2ⁿ⁺¹ + 5 acyclic orientations, classical formulas from a recurrence. Stanley asks for direct proofs. Here are both: an orientation is acyclic exactly when it has no directed square and no winding cycle, counted through rings and blocks; colourings by inclusion-exclusion at each gap.<br>
+The prism Cₙ × K₂ has (q² − 3q + 3)ⁿ + (q − 1)(3 − q)ⁿ + (q − 1)(1 − q)ⁿ + q² − 3q + 1 proper colourings and 7ⁿ − 2·4ⁿ − 2ⁿ⁺¹ + 5 acyclic orientations, classical formulas from a recurrence. Stanley asks for direct proofs. Here are both: an orientation is acyclic exactly when it has no directed square and no winding cycle, counted through rings and blocks; colourings by inclusion-exclusion at each gap.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations/verify">code</a> · The whole note in Lean 4; two programs sharing no code, all orientations to n = 7</sub></p>
 </td>
 <td width="50%" valign="top">
@@ -299,8 +299,8 @@ Draw arcs between points on a line. How many can you draw with no k disjoint arc
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/mahonian-superdiagonals"><img src="assets/mahonian.svg" width="100%" alt="The superdiagonals of the Mahonian triangle"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/mahonian-superdiagonals">The superdiagonals of the Mahonian triangle</a></b><br>
-Count permutations of n with n + i inversions and collect them as n varies. Claesson, Franklín and Steingrímsson conjectured that these superdiagonals are the main diagonal divided by a power of xC(x), up to a rational correction P_i/(1 − x)^i of degree 3i − 2. Proved, with P_i explicit: Lagrange inversion for Laurent series, plus the first two-part partition (n+1)+(n+1), which gives the leading term.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/mahonian-superdiagonals/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/mahonian-superdiagonals/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/mahonian-superdiagonals/verify">code</a> · Identity and degree in Lean 4 (Gessel's Laurent inversion as a stated hypothesis); P_1 to P_4 checked against the published values</sub></p>
+Count permutations of n with n + i inversions and collect them as n varies. Claesson, Franklín and Steingrímsson conjectured that these superdiagonals are the main diagonal divided by a power of xC(x), up to a rational correction Pᵢ/(1 − x)^i of degree 3i − 2. Proved, with Pᵢ explicit: Lagrange inversion for Laurent series, plus the first two-part partition (n+1)+(n+1), which gives the leading term.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/mahonian-superdiagonals/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/mahonian-superdiagonals/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/mahonian-superdiagonals/verify">code</a> · Identity and degree in Lean 4 (Gessel's Laurent inversion as a stated hypothesis); P₁ to P₄ checked against the published values</sub></p>
 </td>
 </tr>
 <tr>
@@ -355,7 +355,7 @@ Weight the edges of an n-cycle along the Fibonacci word. At n = 4F(k) exactly F(
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture"><img src="assets/finch-capture.svg" width="100%" alt="The moment of capture"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture">The moment of capture</a></b><br>
-In x_n = x_(n−1) + x_(n−k)² mod 3, the pre-period ends exactly six steps before the zero run that forces the 4-cycle, for every k ≥ 3; it fails for k = 2. Finch's Conjecture 23.<br>
+In xₙ = xₙ₋₁ + xₙ₋ₖ² mod 3, the pre-period ends exactly six steps before the zero run that forces the 4-cycle, for every k ≥ 3; it fails for k = 2. Finch's Conjecture 23.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture/verify">code</a> · Lean 4 for k ≥ 6 and k = 2; k = 3 by computation</sub></p>
 </td>
 </tr>
