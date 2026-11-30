@@ -9,20 +9,6 @@ Each result is checked end to end in Lean 4.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars"><img src="assets/booby-trap.svg" width="100%" alt="The partition strategy is optimal on every star"></a>
-<p><b><a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars">The partition strategy is optimal on every star</a></b><br>
-A defender hides one booby trap on a network; an attacker takes a connected piece and gains its length unless the trap is inside. Lidbetter and Lin solved symmetric and three-armed stars and conjectured that the attacker's partition strategy is optimal on every star and every tree. True for every star: a defender who spreads the trap near the centre with density W/(a − y)² makes every tail of an arc equally unattractive, and then no connected piece beats the best partition of the star. Trees remain open.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars/verify">code</a></sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits"><img src="assets/patrol.svg" width="100%" alt="Equal visits are best"></a>
-<p><b><a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits">Equal visits are best</a></b><br>
-A patroller visits a location m times per cycle; an attacker arrives at random and is caught at a constant rate while the patroller is present. Mellor, Glazebrook, Lin and Shone proved for two visits that equal search times and equal gaps are best, and conjectured it for every m. True for every m: the attacker's expected time is a quadratic form in the gaps whose kernel is a Green's function on a circle, which turns the problem into a sum of tanh terms, one per visit, maximised when the visits are equal.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits/verify">code</a></sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/alignment-games-k"><img src="assets/alignment.svg" width="100%" alt="Alignment games with two fixed-size choices"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/alignment-games-k">Alignment games with two fixed-size choices</a></b><br>
 A Hider and a Searcher each pick k of n weighted locations, and the Searcher pays the weight of the locations picked by exactly one of them. Gerum and Lidbetter solved k = 1 and left larger k open. Solved for every k: two levels s ≤ t decide everything. Above t both players use level probabilities, between s and t nobody goes, and below s the Searcher always searches. The levels are the saddle point of an explicit convex-concave function.<br>
@@ -207,9 +193,23 @@ Cigler's Hankel determinants of Motzkin path counts equal the determinant of an 
 
 ### Open problems settled, verified by computation
 
-Proved by exhaustive search with independent cross-checks, or by hand with parts in Lean.
+Proved by exhaustive search with independent cross-checks, or by hand with independent machine checks and at most parts in Lean.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars"><img src="assets/booby-trap.svg" width="100%" alt="The partition strategy is optimal on every star"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars">The partition strategy is optimal on every star</a></b><br>
+A defender hides one booby trap on a network; an attacker takes a connected piece and gains its length unless the trap is inside. Lidbetter and Lin solved symmetric and three-armed stars and conjectured that the attacker's partition strategy is optimal on every star and every tree. True for every star: a defender who spreads the trap near the centre with density W/(a − y)² makes every tail of a long arc starting inside its support pay exactly W, and then no connected piece beats the best partition of the star. Trees remain open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars/verify">code</a> · Proved by hand, no Lean; two exact programs sharing no code, every star with arcs of denominator up to 24</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits"><img src="assets/patrol.svg" width="100%" alt="Equal visits are best"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits">Equal visits are best</a></b><br>
+A patroller visits a location m times per cycle; an attacker arrives at random and is caught at a constant rate while the patroller is present. Mellor, Glazebrook, Lin and Shone proved for two visits that equal search times and equal gaps are best, and conjectured it for every m. True for every m: the attacker's expected time is a quadratic form in the gaps whose kernel is a Green's function on a circle, which turns the problem into a sum of tanh terms, one per visit, maximised when the visits are equal.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits/verify">code</a> · Proved by hand, no Lean; two programs sharing no code, one exact on 227,800 patterns</sub></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations"><img src="assets/prism-colourings.svg" width="100%" alt="Colouring and orienting the prism"></a>
