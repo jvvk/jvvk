@@ -171,7 +171,7 @@ If a(n) drops by a(⌊n/2⌋)/n at each odd step, then n a(n) tends to 1/(1 − 
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/precarious-necklaces"><img src="assets/precarious.svg" width="100%" alt="Precarious necklaces"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/precarious-necklaces">Precarious necklaces</a></b><br>
-The shortest necklace with no rotational symmetry that gains one whenever a colour is removed has 2m·P_m beads for 2m colours and P_m(2m·p_{m+1} + 1) for 2m + 1, P_m the product of the first m primes; Weiss's question.<br>
+The shortest necklace with no rotational symmetry that gains one whenever a colour is removed has 2m·Pₘ beads for 2m colours and Pₘ(2m·pₘ₊₁ + 1) for 2m + 1, Pₘ the product of the first m primes; Weiss's question.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/precarious-necklaces/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/precarious-necklaces/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/precarious-necklaces/verify">code</a></sub></p>
 </td>
 </tr>
@@ -179,7 +179,7 @@ The shortest necklace with no rotational symmetry that gains one whenever a colo
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/dao-cyclic-frobenius"><img src="assets/dao-frobenius.svg" width="100%" alt="The Frobenius number of Dao's cyclic semigroups"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/dao-cyclic-frobenius">The Frobenius number of Dao's cyclic semigroups</a></b><br>
-With x_i = 1 + a_i + a_i a_{i+1} + ⋯ (indices cyclic), the semigroup ⟨x_1, …, x_n⟩ misses exactly up to (n − 1)(a_1⋯a_n − 1), extending ab − 1 for two generators; Hailong Dao's question.<br>
+With xᵢ = 1 + aᵢ + aᵢaᵢ₊₁ + ⋯ (indices cyclic), the semigroup ⟨x₁, …, xₙ⟩ misses exactly up to (n − 1)(a₁⋯aₙ − 1), extending ab − 1 for two generators; Hailong Dao's question.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/dao-cyclic-frobenius/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/dao-cyclic-frobenius/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/dao-cyclic-frobenius/verify">code</a></sub></p>
 </td>
 <td width="50%" valign="top">
@@ -557,7 +557,7 @@ Part of the question answered; the rest is still open.
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/odd-approximations-of-pi"><img src="assets/odd-pi.svg" width="100%" alt="An inequality governed by the odd approximations of π"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/odd-approximations-of-pi">An inequality governed by the odd approximations of π</a></b><br>
-MathOverflow 354383 asks whether |Σ xₖe^{ik}|² ≤ (2 + n/4) Σ xₖ² for non-negative weights. The best constant is finite exactly when Σ q_{r+1}/q_r³ converges over the odd continued-fraction denominators of 1/(2π), for every irrational rotation: even denominators such as 710 (from 355/113) do no harm, because the matching Fourier mode vanishes. For π the maximum over n ≤ 10^3050 lies in [1.0466327, 1.0466384]; the constant 2 holds for all n under an explicit condition on the expansion beyond 3000 certified terms, and settling it either way needs approximation results at exponent 4.<br>
+MathOverflow 354383 asks whether |Σ xₖeⁱᵏ|² ≤ (2 + n/4) Σ xₖ² for non-negative weights. The best constant is finite exactly when Σ qᵣ₊₁/qᵣ³ converges over the odd continued-fraction denominators of 1/(2π), for every irrational rotation: even denominators such as 710 (from 355/113) do no harm, because the matching Fourier mode vanishes. For π the maximum over n ≤ 10³⁰⁵⁰ lies in [1.0466327, 1.0466384]; the constant 2 holds for all n under an explicit condition on the expansion beyond 3000 certified terms, and settling it either way needs approximation results at exponent 4.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/odd-approximations-of-pi/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/odd-approximations-of-pi/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/odd-approximations-of-pi/verify">code</a> · Reformulation, Fourier expansion, upper and lower bounds in Lean; 3000-term interval certificate with an independent recheck</sub></p>
 </td>
 <td width="50%" valign="top">
