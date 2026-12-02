@@ -210,7 +210,7 @@ Proved by exhaustive search with independent cross-checks, or by hand with indep
 <a href="https://github.com/jvvk/mathematics/tree/main/three-row-pawns"><img src="assets/pawns.svg" width="100%" alt="Removing pawns on three rows: only 3 × 3 is a second-player win"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/three-row-pawns">Removing pawns on three rows: only 3 × 3 is a second-player win</a></b><br>
 Pawns stand on a 3 × n grid; a move removes any pawns from one row or one column, and whoever cannot move loses. This is the two-dimensional Nim of Eggleton, Fraenkel and Rothschild; boards with an even side were settled by symmetry, and odd boards only by computer for small n. For every odd n ≥ 5 the first player wins by clearing the top row from n − 3 columns. The proof describes the second-player wins exactly when at most three columns hold a top-row pawn, by an eventually periodic rule, and checks it for every size with a Presburger certificate in Z3.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/three-row-pawns/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/three-row-pawns/verify">code</a> · No Lean; Z3 certificate for all sizes, exact solver and independent audit on 93.5 million positions, move-elimination check</sub></p>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/three-row-pawns/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/three-row-pawns/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/three-row-pawns/verify">code</a> · No Lean; Z3 certificate for all sizes, exact solver and independent audit on 93.5 million positions, move-elimination check</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/narrow-misere-dots-and-boxes"><img src="assets/dots-boxes.svg" width="100%" alt="In misère Dots-and-Boxes on a strip, the first player needs only a quarter"></a>
@@ -230,7 +230,7 @@ Three players bet all-in in random pairs: the poorer of the two stakes everythin
 <a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-two-questions"><img src="assets/digraph-hub.svg" width="100%" alt="Every value is a strongly connected Digraph placement game"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-two-questions">Every value is a strongly connected Digraph placement game</a></b><br>
 Clow and McKay asked whether some game values have no connected Digraph placement realisation. None: add a blue vertex joined both ways to everything. Moving there clears the board, a move Left never needs when Left already wins moving first, so the value is unchanged and the digraph becomes strongly connected, at the cost of one vertex for nonzero values (tight for integers 2 and above). The same note lists every value with exactly one blue vertex, answering Clow, Davies and McKay's Open Problem 5.3: a few families of numbers and one family of switches, with the least number of red vertices for each.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-two-questions/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-two-questions/verify">code</a> · Proved by hand, no Lean; exact canonical-form checks and an independent exhaustive search of every position up to 5 vertices</sub></p>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-two-questions/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-two-questions/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-two-questions/verify">code</a> · Proved by hand, no Lean; exact canonical-form checks and an independent exhaustive search of every position up to 5 vertices</sub></p>
 </td>
 </tr>
 <tr>
@@ -238,13 +238,13 @@ Clow and McKay asked whether some game values have no connected Digraph placemen
 <a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-nimbers"><img src="assets/nimbers.svg" width="100%" alt="The nimber *n needs 2n vertices"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-nimbers">The nimber *n needs 2n vertices</a></b><br>
 In Digraph placement each player deletes a vertex of their colour and everything it points to. Clow and McKay built the nimber *n on 2n vertices and conjectured that nothing smaller works. True: in any Digraph placement game equal to *n, Left can make n moves in a row, each on its own blue vertex, and by colour symmetry Right can too. The engine is one tempo lemma: a position no better than *m for Left, but not at most *j, gives Left j + 1 consecutive moves.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-nimbers/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-nimbers/verify">code</a> · Proved by hand, no Lean; three exact programs, two sharing no code with the first, every digraph up to 5 vertices</sub></p>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-nimbers/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-nimbers/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/digraph-placement-nimbers/verify">code</a> · Proved by hand, no Lean; three exact programs, two sharing no code with the first, every digraph up to 5 vertices</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars"><img src="assets/booby-trap.svg" width="100%" alt="The partition strategy is optimal on every star"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars">The partition strategy is optimal on every star</a></b><br>
 A defender hides one booby trap on a network; an attacker takes a connected piece and gains its length unless the trap is inside. Lidbetter and Lin solved symmetric and three-armed stars and conjectured that the attacker's partition strategy is optimal on every star and every tree. True for every star: a defender who spreads the trap near the centre with density W/(a − y)² makes every tail of a long arc starting inside its support pay exactly W, and then no connected piece beats the best partition of the star. Trees remain open.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars/verify">code</a> · Proved by hand, no Lean; two exact programs sharing no code, every star with arcs of denominator up to 24</sub></p>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/booby-trap-stars/verify">code</a> · Proved by hand, no Lean; two exact programs sharing no code, every star with arcs of denominator up to 24</sub></p>
 </td>
 </tr>
 <tr>
@@ -252,7 +252,7 @@ A defender hides one booby trap on a network; an attacker takes a connected piec
 <a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits"><img src="assets/patrol.svg" width="100%" alt="Equal visits are best"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits">Equal visits are best</a></b><br>
 A patroller visits a location m times per cycle; an attacker arrives at random and is caught at a constant rate while the patroller is present. Mellor, Glazebrook, Lin and Shone proved for two visits that equal search times and equal gaps are best, and conjectured it for every m. True for every m: the attacker's expected time is a quadratic form in the gaps whose kernel is a Green's function on a circle, which turns the problem into a sum of tanh terms, one per visit, maximised when the visits are equal.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits/verify">code</a> · Proved by hand, no Lean; two programs sharing no code, one exact on 227,800 patterns</sub></p>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/patrol-equal-visits/verify">code</a> · Proved by hand, no Lean; two programs sharing no code, one exact on 227,800 patterns</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/prism-colourings-orientations"><img src="assets/prism-colourings.svg" width="100%" alt="Colouring and orienting the prism"></a>
@@ -356,7 +356,7 @@ Magic squares of nine squares are rational points of the Auel-Singer surface in 
 <a href="https://github.com/jvvk/mathematics/tree/main/fibonacci-cycle-eigenvalues"><img src="assets/fibonacci-cycle.svg" width="100%" alt="Double eigenvalues of Fibonacci-weighted cycles"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/fibonacci-cycle-eigenvalues">Double eigenvalues of Fibonacci-weighted cycles</a></b><br>
 Weight the edges of an n-cycle along the Fibonacci word. At n = 4F(k) exactly F(k) Laplacian eigenvalues are double, for any two weights; for weights 1 and 2 the eigenvalue 1 is double only at n = 20, 33, 53, 106. Foltz's conjecture, OEIS A401899.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/fibonacci-cycle-eigenvalues/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/fibonacci-cycle-eigenvalues/verify">code</a> · Exact computation over Q[λ] with an independent recheck; no Lean</sub></p>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/fibonacci-cycle-eigenvalues/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/fibonacci-cycle-eigenvalues/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/fibonacci-cycle-eigenvalues/verify">code</a> · Exact computation over Q[λ] with an independent recheck; no Lean</sub></p>
 </td>
 </tr>
 <tr>
@@ -571,6 +571,20 @@ The integral of tanh(x)tanh(2x)⋯tanh(nx)/x² reduces, for odd n, to logarithms
 Part of the question answered; the rest is still open.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/hall-littlewood-three-rows"><img src="assets/hl-three-rows.svg" width="100%" alt="Hall–Littlewood parameter change is positive for three-row columns"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/hall-littlewood-three-rows">Hall–Littlewood parameter change is positive for three-row columns</a></b><br>
+Bhattacharya conjectured that changing the Hall–Littlewood parameter from t to t+1 has a transition matrix with coefficients in Z≥0[t]; Bhattacharya, Dai, Hou and Tong proved hooks, two columns and a few column families. True for every column with at most three rows: group the Kostant expansion by what moves into the first row and out of the last, the grouped weights are nondecreasing, and the one negative sign of each straightening coefficient telescopes against them. A sign-free first-row recursion carries this to four-row columns when μ₁ > λ₂ or λ₃ > μ₄; the general case is open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/hall-littlewood-three-rows/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/hall-littlewood-three-rows/verify">code</a> · Proved by hand, no Lean; formula checked against exact charge-statistic data for every three-row column with |μ| ≤ 15</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/stembridge-two-row-tp2"><img src="assets/stembridge-tp2.svg" width="100%" alt="Two-row monomial immanants on TP₂ matrices"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/stembridge-two-row-tp2">Two-row monomial immanants on TP₂ matrices</a></b><br>
+Stembridge asked in 1992 whether nonnegative 2 × 2 minors are enough to make a two-row monomial immanant nonnegative; the totally nonnegative case was known since Wolfgang. Yes for every two-row shape with at most eight boxes, by exact certificates of coefficientwise positivity in a multiplicative parametrisation (up to 5.6 million nodes), each accepted by two independent checkers; yes for every matrix of rank at most two; and the lowest nonzero layer of the parametrisation is always nonnegative. The general two-row case is open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/stembridge-two-row-tp2/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/stembridge-two-row-tp2/verify">code</a> · No Lean; certificates checked by two independent checkers sharing no code with the search, mutation-tested</sub></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/odd-approximations-of-pi"><img src="assets/odd-pi.svg" width="100%" alt="An inequality governed by the odd approximations of π"></a>
