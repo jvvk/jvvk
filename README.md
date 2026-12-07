@@ -383,7 +383,7 @@ Weight the edges of an n-cycle along the Fibonacci word. At n = 4F(k) exactly F(
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture"><img src="assets/finch-capture.svg" width="100%" alt="The moment of capture"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture">The moment of capture</a></b><br>
-In xₙ = xₙ₋₁ + xₙ₋ₖ² mod 3, the pre-period ends exactly six steps before the zero run that forces the 4-cycle, for every k ≥ 3; it fails for k = 2. Finch's Conjecture 23.<br>
+In xₙ = xₙ₋₁ + xₙ₋ₖ² mod 3, the pre-period ends exactly six steps before the zero run that forces the 4-cycle, for every k ≥ 3; it fails for k = 2. Finch's Conjecture 23 (first proved by A. Shostka, November 2026).<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/moment-of-capture/verify">code</a> · Lean 4 for k ≥ 6 and k = 2; k = 3 by computation</sub></p>
 </td>
 </tr>
