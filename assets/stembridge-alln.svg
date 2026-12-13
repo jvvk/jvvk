@@ -34,10 +34,10 @@
   <text x="500" y="200" font-size="15" text-anchor="middle">π(i j), a 7-cycle</text>
   <!-- right panel text -->
   <text x="600" y="70" font-size="15" font-weight="bold">TP₂ suffices for</text>
-  <text x="600" y="95" font-size="14">• every (a, b) with n ≤ 8</text>
-  <text x="600" y="118" font-size="14">• rank ≤ 2, all n</text>
-  <text x="600" y="141" font-size="14">• the degree-b layer, all n</text>
+  <text x="600" y="95" font-size="14">• every two-row shape</text>
+  <text x="600" y="118" font-size="14">• every n</text>
+  <text x="600" y="141" font-size="14">• checked in Lean 4</text>
   <text x="400" y="240" font-size="13" text-anchor="middle">φ^(a,b)[A] = ab·S_(a,b)(A) − n·C_n(A). Merging the two cycles changes the weight by a 2×2 minor,</text>
   <text x="400" y="260" font-size="13" text-anchor="middle">which is nonnegative on TP₂ when the two coloured arrows do not cross.</text>
-  <text x="400" y="280" font-size="13" text-anchor="middle">The question is whether the uncrossed merges outweigh the crossed ones.</text>
+  <text x="400" y="280" font-size="13" text-anchor="middle">A charging argument sends the weight of each n-cycle to permutations of type (a, b), none overpaid.</text>
 </g></svg>
