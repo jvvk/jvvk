@@ -361,6 +361,20 @@ Walks on the square lattice that never return to the half-line left of the origi
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/ruckle-accumulation-games"><img src="assets/ruckle.svg" width="100%" alt="Ruckle's accumulation game conjecture holds when n − k ≤ 6"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/ruckle-accumulation-games">Ruckle's accumulation game conjecture holds when n − k ≤ 6</a></b><br>
+A hider spreads material over n locations and a searcher removes r of them; the hider wins if the k = n − r left hold at least one unit. Kikuta and Ruckle conjectured in 2002 that some uniform spread is always optimal, and Leong, Dimakis and Ho conjectured the same for symmetric storage allocations. It holds whenever at most six locations are removed: the Manickam–Miklós–Singhi inequality covers large n, and every step of the finite band below is closed by a classical argument or a branch-and-bound certificate.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/ruckle-accumulation-games/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/ruckle-accumulation-games/verify">code</a> · Computer-assisted, no Lean: 74 certificates, each accepted in exact arithmetic by two checkers sharing no code; 36 corrupted certificates rejected</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/box-search-quadratic-support"><img src="assets/box-search.svg" width="100%" alt="Optimal Searcher strategies of quadratic support for two hidden objects among boxes with two search times"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/box-search-quadratic-support">Optimal Searcher strategies of quadratic support for two hidden objects among boxes with two search times</a></b><br>
+In Lidbetter's box search game a Hider puts two objects in n boxes and the Searcher pays the time until both are found. Lidbetter's optimal Searcher mixes C(n, 2)(n − 2)! orders, and he asked for one using only O(n²). With two search times, each on m boxes: when m is a prime power, one random affine map labels both classes and a weighted mix of two couplings is optimal with at most 6m(m − 1) orders; when 2m + 1 is prime, folded multiplier maps give at most n², via a footrule identity that seems to be new.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/box-search-quadratic-support/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/box-search-quadratic-support/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/box-search-quadratic-support/verify">code</a> · Both theorems in Lean 4, from the definition of the game; 20 mutation tests; an independent exact checker sharing no code</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/k-path-hamiltonian-graphs"><img src="assets/k-path-hamiltonian.svg" width="100%" alt="Every k-path Hamiltonian graph is (k−1)-path Hamiltonian"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/k-path-hamiltonian-graphs">Every k-path Hamiltonian graph is (k−1)-path Hamiltonian</a></b><br>
 A Hamiltonian graph is k-path Hamiltonian if every path on exactly k vertices lies on a Hamiltonian cycle. Ping Zhang asked in 2016 whether that forces the same for paths on k − 1 vertices; it was known only for k ≤ 8 and k ≥ n − 2. The answer is yes for every k. The key is an extension lemma: if every path on m + 1 vertices can be lengthened at both ends, a stretch of a shorter path inside a longer one can be slid along and grown, by appending a vertex or by a Pósa rotation, until the whole path lies inside.<br>
