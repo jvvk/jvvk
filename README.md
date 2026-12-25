@@ -1035,31 +1035,40 @@ When do two binary words give tridiagonal matrices with the same characteristic 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/arrow-32-1to3"><img src="assets/arrow-32.svg" width="100%" alt="A generating tree for the arrow pattern (32; 1→3)"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/arrow-32-1to3">A generating tree for the arrow pattern (32; 1→3)</a></b><br>
+An arrow pattern asks for a classical pattern in a permutation and a value of its cycle form at the same time. Zhou and Yu asked how many permutations avoid (32; 1→3); the Omega Institute answered first, in Lean, by splitting off the last cycle. This note gives a different proof: deleting the entry 1 from an avoider leaves an avoider, and labelling each one by its right-to-left minima turns the count into walks on a stack, giving F = 1 + t − t³ with t = x(1 + t − t³)/(1 − t). For the companion question it observes that the two arrow-Wilf-equivalent classes match fixed point by fixed point, both counted by Rakotondrajao's numbers from Euler's difference table.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/arrow-32-1to3/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/arrow-32-1to3/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/arrow-32-1to3/verify">code</a> · The cubic and the refined equivalence in Lean 4 on the literal definition; every number rechecked</sub></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/k-path-hamiltonian-graphs"><img src="assets/k-path-hamiltonian.svg" width="100%" alt="Every k-path Hamiltonian graph is (k−1)-path Hamiltonian: Parsons's theorem and a formal proof"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/k-path-hamiltonian-graphs">Every k-path Hamiltonian graph is (k−1)-path Hamiltonian: Parsons's theorem and a formal proof</a></b><br>
 A Hamiltonian graph is k-path Hamiltonian if every path on exactly k vertices lies on a Hamiltonian cycle. Ping Zhang asked in 2016 whether that forces the same for paths on k − 1 vertices; Parsons had already proved it in 1978. This note gives a self-contained proof: if every path on m + 1 vertices can be lengthened at both ends, a stretch of a shorter path inside a longer one can be slid along and grown, by appending a vertex or by a Pósa rotation, until the whole path lies inside.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/k-path-hamiltonian-graphs/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/k-path-hamiltonian-graphs/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/k-path-hamiltonian-graphs/verify">code</a> · Lean 4 for 3 ≤ k ≤ n − 1; exhaustive check of every connected graph to 10 vertices</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/six-circles-rectangle"><img src="assets/six-circles.svg" width="100%" alt="Six circles in a rectangle"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/six-circles-rectangle">Six circles in a rectangle</a></b><br>
 The red segment is exactly as long as the rectangle is tall: a proof by classical geometry alone.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/six-circles-rectangle/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/six-circles-rectangle/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/six-circles-rectangle/verify">code</a> · In Lean, step by step</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/mirror-inverse-trees"><img src="assets/mirror-inverse.svg" width="100%" alt="Why some tree series invert to their own mirror image"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/mirror-inverse-trees">Why some tree series invert to their own mirror image</a></b><br>
 Count plane trees in which an only child is a leaf: F = x + x² + x³ + 3x⁴ + ⋯. Stanley observed that F inverts to −F(−x) and asked why. The general answer is Parker's Inversion Theorem (1993), specialised, written out here as one sign-reversing involution for every F = x + φ(xF). New: a bijection showing Stanley's trees are the large Schröder case, a combinatorial proof of Somos's identity.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/mirror-inverse-trees/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/mirror-inverse-trees/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/mirror-inverse-trees/verify">code</a> · The involution and the Schröder records in Lean 4; two programs sharing no code, all objects to size 11</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/internal-triangles-bijection"><img src="assets/internal-triangles.svg" width="100%" alt="Internal triangles in triangulations of a polygon"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/internal-triangles-bijection">Internal triangles in triangulations of a polygon</a></b><br>
 A triangle is internal if no side lies on the boundary. Over all triangulations of the (n + 2)-gon there are 2·C(2n − 3, n − 4) of them, and Stanley asks for a direct bijective proof. One is implicit in Dershowitz and Zaks (1989), specialised here for the first time; this note gives a different one on the polygon itself, matching each marked triangulation with a word of n − 4 U's and n + 1 D's.<br>
 <sub><a href="https://github.com/jvvk/mathematics/tree/main/internal-triangles-bijection/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/internal-triangles-bijection/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/internal-triangles-bijection/verify">code</a> · The bijection on binary trees in Lean 4; two programs sharing no code, every triangulation to n = 12</sub></p>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
