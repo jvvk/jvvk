@@ -9,6 +9,20 @@ Each result is checked end to end in Lean 4.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/t-tone-cycles-and-trees"><img src="assets/t-tone-cycles-and-trees.svg" width="100%" alt="t-tone colourings of long cycles, and 3-tone colourings of trees"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/t-tone-cycles-and-trees">t-tone colourings of long cycles, and 3-tone colourings of trees</a></b><br>
+Give every vertex of a graph t colours so that two vertices at distance d share fewer than d of them. Cranston and LaFayette conjectured in 2023 that a long cycle needs no more colours than a long path, and proved it for t = 3, 4 and 5. It holds for every t ≥ 2. For t = 3, every tree needs exactly as many colours as the star of the same maximum degree Δ ≥ 2, the first open case of a conjecture of Bennett and Nichols (2025), who checked Δ ≤ 7; t ≥ 4 stays open. Both proofs repair a good local pattern by exchanging pairs of colours.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/t-tone-cycles-and-trees/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/t-tone-cycles-and-trees/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/t-tone-cycles-and-trees/verify">code</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/maker-breaker-prime-squares"><img src="assets/maker-breaker-prime-squares.svg" width="100%" alt="A Maker-Breaker game with unit fractions: Maker can win on {1, …, p²}"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/maker-breaker-prime-squares">A Maker-Breaker game with unit fractions: Maker can win on {1, …, p²}</a></b><br>
+Two players take turns to claim numbers from 1 to n. Maker, who moves first, wins on owning numbers whose reciprocals, k of them with repeats allowed, add up to another unit fraction in Maker's hands. Gaiser and Horn conjectured in 2024 that n = k + 2 is the least board on which Maker can win when k + 1 is the square of an odd prime. Maker already wins on k + 1 = 43² = 1849 numbers, and for infinitely many other primes: the fourth move completes one of two threats made by the third. Which other primes allow this stays open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/maker-breaker-prime-squares/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/maker-breaker-prime-squares/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/maker-breaker-prime-squares/verify">code</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/albus-two-heaps"><img src="assets/albus-two-heaps.svg" width="100%" alt="The P-positions of two-heap ALBUS"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/albus-two-heaps">The P-positions of two-heap ALBUS</a></b><br>
 ALBUS is Nim in which a player may not remove as many counters as any current heap holds. Nowakowski's list of unsolved problems in combinatorial games (Games of No Chance 6, 2025, A19) records two heaps as unsolved; a solution claimed at Games-at-Dal 2014 was never written down. Write s(k) for the total exponent of 2, 3 and 5 in k. The P-positions are {k, k} and {k, 2k} with s(k) even, and {2k, 3k} and {3k, 5k} with k odd and the exponents of 3 and 5 in k both even. Every heap size is the larger heap of exactly one P-position.<br>
