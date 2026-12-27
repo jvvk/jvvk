@@ -9,6 +9,20 @@ Each result is checked end to end in Lean 4.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/weak-odd-coverings"><img src="assets/weak-odd-coverings.svg" width="100%" alt="Every digraph has a weak-odd covering with two colours"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/weak-odd-coverings">Every digraph has a weak-odd covering with two colours</a></b><br>
+Colour the arcs of a digraph so that every vertex has a colour that occurs an odd number of times among the arcs coming in, if there are any, and an odd number of times among the arcs going out, if there are any. Three colours always suffice, and two do not. In 2022 Hernández-Cruz, Petruševski and Škrekovski asked whether two are enough when an arc may carry both. They are, for every finite digraph, with loops and parallel arcs allowed; before, this was known for tournaments. The proof labels a spanning tree from the leaves to the root and repairs the root by one exchange. How few arcs need both colours stays open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/weak-odd-coverings/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/weak-odd-coverings/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/weak-odd-coverings/verify">code</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/critical-graphs-overlap"><img src="assets/critical-graphs-overlap.svg" width="100%" alt="Critical graphs in which all maximum independent sets overlap"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/critical-graphs-overlap">Critical graphs in which all maximum independent sets overlap</a></b><br>
+A graph is edge α-critical if removing any edge makes room for a larger independent set. After a question of Krüger (2015), Deniz, Levit and Mandrescu conjectured in 2023 that such a graph, if it has no isolated vertices, always has two maximum independent sets with no vertex in common. It is false: there is a connected counterexample on n vertices for every n ≥ 18. Glued copies of the one with 18 vertices give graphs in which any two maximum independent sets share at least k vertices, for every k. Whether a counterexample with 13 to 17 vertices exists stays open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/critical-graphs-overlap/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/critical-graphs-overlap/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/critical-graphs-overlap/verify">code</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/t-tone-cycles-and-trees"><img src="assets/t-tone-cycles-and-trees.svg" width="100%" alt="t-tone colourings of long cycles, and 3-tone colourings of trees"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/t-tone-cycles-and-trees">t-tone colourings of long cycles, and 3-tone colourings of trees</a></b><br>
 Give every vertex of a graph t colours so that two vertices at distance d share fewer than d of them. Cranston and LaFayette conjectured in 2023 that a long cycle needs no more colours than a long path, and proved it for t = 3, 4 and 5. It holds for every t ≥ 2. For t = 3, every tree needs exactly as many colours as the star of the same maximum degree Δ ≥ 2, the first open case of a conjecture of Bennett and Nichols (2025), who checked Δ ≤ 7; t ≥ 4 stays open. Both proofs repair a good local pattern by exchanging pairs of colours.<br>
