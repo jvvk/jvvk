@@ -783,6 +783,20 @@ Part of the question answered; the rest is still open.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/saari-all-but-one-collinear"><img src="assets/saari-all-but-one-collinear.svg" width="100%" alt="Saari's conjecture when all bodies but one stay on a moving line"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/saari-all-but-one-collinear">Saari's conjecture when all bodies but one stay on a moving line</a></b><br>
+Saari conjectured in 1970 that bodies moving under gravity with constant moment of inertia turn as a rigid body. This holds for five or more bodies in the plane, with any masses, when all but one of them stay on a common line that may move freely. The last body must then lie on the line too. If it meets the line at some time, imaginary time gives the proof, which is formalised in Lean; if it never does, the proof is by hand. The general conjecture stays open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/saari-all-but-one-collinear/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/saari-all-but-one-collinear/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/saari-all-but-one-collinear/verify">code</a> · One case in Lean, the rest by hand</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/six-body-finiteness"><img src="assets/six-body-finiteness.svg" width="100%" alt="Finitely many central configurations for six bodies with comparable masses"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/six-body-finiteness">Finitely many central configurations for six bodies with comparable masses</a></b><br>
+In a central configuration each body is pulled to the centre of mass with a force proportional to its distance. Smale's sixth problem asks whether given masses always have only finitely many such shapes, up to similarity. Six bodies do when the largest mass is at most four times the smallest, more generally when 1/√a + 1/√b ≥ 1/√c for the two largest masses a, b and the smallest c, and when five masses are equal. The question for all six-body masses stays open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/six-body-finiteness/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/six-body-finiteness/verify">code</a> · Proof by hand, not formalised</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/genus-unimodality"><img src="assets/genus-unimodality.svg" width="100%" alt="Unimodal genus distributions for products of cubic outerplanar graphs and for planar graphs of bounded degree"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/genus-unimodality">Unimodal genus distributions for products of cubic outerplanar graphs and for planar graphs of bounded degree</a></b><br>
 Count the rotation systems of a graph by the genus of the surface they embed it in. Gross, Robbins and Tucker conjectured the counts are log-concave; Mohar disproved that and conjectured they are always unimodal. For cubic outerplanar graphs Chen and Yang reduced the question to the matching number of a random edge subset of a tree, where log-concavity fails. Unimodality holds for every finite product of the tree polynomials of diameter at most four, through a coefficient test whose products are always unimodal; for every forest with expected matching deficit at most 1/2 or above an absolute constant, so for all but an exponentially small proportion of 2-connected cubic outerplanar multigraphs; and for large simple planar graphs of bounded degree, 2-connected and 3-edge-connected, with small cuts, including bounded treewidth. The general conjecture stays open.<br>
