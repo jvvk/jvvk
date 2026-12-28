@@ -959,8 +959,8 @@ MathOverflow 354383 asks whether |Σ xₖeⁱᵏ|² ≤ (2 + n/4) Σ xₖ² for 
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/fences-orbit-maximisers"><img src="assets/fences-orbits.svg" width="100%" alt="Fences do not maximise orbits of linear extensions"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/fences-orbit-maximisers">Fences do not maximise orbits of linear extensions</a></b><br>
-The posets with the most orbits of linear extensions are found exactly for n ≤ 11, and for every n ≥ 58 none is a disjoint union of fences; Richard Stanley's question.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/fences-orbit-maximisers/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/fences-orbit-maximisers/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/fences-orbit-maximisers/verify">code</a> · Theorem 2 for n ≥ 181 in Lean; 58 ≤ n ≤ 180 and n ≤ 11 by exact computation; 12 ≤ n ≤ 57 open</sub></p>
+A disjoint union of fences has the most orbits of linear extensions exactly for n ≤ 7, n = 9 and n = 13; Richard Stanley's question.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/fences-orbit-maximisers/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/fences-orbit-maximisers/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/fences-orbit-maximisers/verify">code</a> · Theorem 2 for n ≥ 181 in Lean, and n = 13 in Lean from its enumerations; the other cases by exact computation</sub></p>
 </td>
 </tr>
 <tr>
