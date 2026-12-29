@@ -1175,10 +1175,10 @@ Every best chain has lengths rising then falling; exactly three orders occur for
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity"><img src="assets/polyomino-parity.svg" width="100%" alt="Polyomino rectangles by parity"></a>
-<p><b><a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity">Polyomino rectangles by parity</a></b><br>
-One copy of every hole-free n-omino tiles no rectangle for n = 8, 10 or 16, because the pieces' checkerboard imbalances add up to 2 mod 4 (for n = 16, over 11,230,003 pieces). Sizes 9 and 11 to 15 stay open.<br>
-<sub><a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity/verify">code</a> · Parity argument in Lean; totals by two enumerations</sub></p>
+<a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity"><img src="assets/polyomino-parity.svg" width="100%" alt="Polyomino rectangles: no for 8, 10, 16; yes for 9, 11"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity">Polyomino rectangles: no for 8, 10, 16; yes for 9, 11</a></b><br>
+One copy of every hole-free n-omino tiles no rectangle for n = 8, 10 or 16, because the pieces' checkerboard imbalances add up to 2 mod 4. For n = 9 and 11 it does, and every possible rectangle is found: short side at least 8, and at least 11. Sizes 12 to 15 stay open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/polyomino-rectangle-parity/verify">code</a> · Parity argument in Lean; tilings and counts checked twice</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/boomerangs-polya-orchard"><img src="assets/boomerangs.svg" width="100%" alt="Boomerangs in Pólya's orchard"></a>
