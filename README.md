@@ -9,6 +9,20 @@ Each result is checked end to end in Lean 4.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/pentagram-petal-probability"><img src="assets/pentagram-petal-probability.svg" width="100%" alt="The random pentagram petal probability is not one half"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/pentagram-petal-probability">The random pentagram petal probability is not one half</a></b><br>
+Join five random points on a circle as a pentagram and take three consecutive petals, with areas a, b and c. Is a² < bc exactly as likely as not? Asked on MathOverflow and Math Stack Exchange in 2024, where 140 billion simulated trials pointed just below one half. A computer-assisted proof settles it: the probability lies between 0.49994616 and 0.49994635.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/pentagram-petal-probability/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/pentagram-petal-probability/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/pentagram-petal-probability/verify">code</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/three-spheres-plane"><img src="assets/three-spheres-plane.svg" width="100%" alt="Three spheres and a plane: a probability of one half"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/three-spheres-plane">Three spheres and a plane: a probability of one half</a></b><br>
+Three unit spheres are centred one unit apart on a line. Pick a random point on each. How likely is the plane through the three points to cut the segment joining the outer centres? Asked on Math Stack Exchange in 2025. Exactly one half: the middle point sees that segment at a right angle, so one reflection swaps cutting with missing.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/three-spheres-plane/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/three-spheres-plane/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/three-spheres-plane/verify">code</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/quadratic-reciprocal-sum-rationality"><img src="assets/quadratic-reciprocal.svg" width="100%" alt="When is the sum of 1/(an² + bn + c) rational?"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/quadratic-reciprocal-sum-rationality">When is the sum of 1/(an² + bn + c) rational?</a></b><br>
 Asked on MathOverflow in 2025. For integers a, b, c the sum telescopes, and is rational, when b² − 4ac = k²a². Whenever a divides b, or the discriminant is a positive square, that is the only way: otherwise the sum is transcendental. The new case, a positive nonsquare discriminant, follows from Schanuel's theorem. The case where a does not divide b stays open.<br>
