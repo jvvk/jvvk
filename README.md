@@ -9,6 +9,20 @@ Each result is checked end to end in Lean 4.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/q-fano-alpha-points"><img src="assets/q-fano-alpha-points.svg" width="100%" alt="At most four α-points in a binary q-Fano plane"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/q-fano-alpha-points">At most four α-points in a binary q-Fano plane</a></b><br>
+Does a set of planes in a 7-dimensional space over two elements exist that contains every line exactly once? This q-analogue of the Fano plane is open. A point is an α-point if the planes through it look like the projective plane over four elements. Earlier bounds were 42 and 21 (15 given a computer search); there are at most four, and at most two if the design has a symmetry. The 35,739 cases left after symmetry are each ruled out by an integer certificate, found and checked twice by programs that share no code.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/q-fano-alpha-points/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/q-fano-alpha-points/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/q-fano-alpha-points/verify">code</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/q-middle-levels"><img src="assets/q-middle-levels.svg" width="100%" alt="A Hamilton cycle through the middle subspaces of a 7-dimensional space"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/q-middle-levels">A Hamilton cycle through the middle subspaces of a 7-dimensional space</a></b><br>
+List all 3- and 4-dimensional subspaces of a 7-dimensional space over a finite field in one cycle, each contained in or containing the next. Etzion conjectured in 2013 that this can always be done, the q-analogue of the middle levels theorem. It is true for every field size, and in every dimension 2k + 1 once the field has at least 16k² elements. The two-element case is checked in Lean.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/q-middle-levels/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/q-middle-levels/lean">Lean</a> · <a href="https://github.com/jvvk/mathematics/tree/main/q-middle-levels/verify">code</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/alternating-sorts-log-star"><img src="assets/alternating-sorts-log-star.svg" width="100%" alt="How many sorts a random binary matrix needs"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/alternating-sorts-log-star">How many sorts a random binary matrix needs</a></b><br>
 Sort the rows of an n × n matrix of random bits into dictionary order, then the columns, then the rows again, until both are sorted. How many sorts does that take on average? Asked on MathOverflow in 2026. The answer is 2 log* n plus a bounded error, where log* n counts how many times the logarithm must be taken to bring n below 1. Each sort leaves a smaller random block inside the matrix that runs its own sorting process two steps behind.<br>

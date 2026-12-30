@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560"><style>.lab{font-family:Menlo,Consolas,monospace;fill:#1c1b1a}.cap{font-family:'Avenir Next','Helvetica Neue',Arial,sans-serif;font-size:28px;font-weight:600}.cap.small{font-size:22px}.axis{font-family:Menlo,Consolas,monospace;font-size:18px;fill:#6b655c}</style><rect width="1000" height="560" rx="18" fill="#f5f0e6"/><g transform="translate(40.00,82.20) scale(0.9200)"><rect width="1000" height="430" fill="#fbfaf7"/><g transform="translate(-0.0 22.9) scale(1.3158)" font-family="Helvetica,Arial,sans-serif">
+<rect width="760" height="292" fill="#fbfaf7"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" fill="#2c3e50">Upper bounds on the number of α-points of a binary q-Fano plane</text>
+<text x="218" y="59" text-anchor="end" font-size="14" fill="#2c3e50">Kurz <tspan fill="#7f8c8d" font-size="12">(Nov 2026)</tspan></text>
+<rect x="230" y="44" width="462.0" height="22" fill="#7f8c8d"/>
+<text x="700.0" y="60" font-size="14" fill="#7f8c8d" font-weight="bold">42</text>
+<text x="218" y="103" text-anchor="end" font-size="14" fill="#2c3e50">Badalov <tspan fill="#7f8c8d" font-size="12">(2 Dec 2026)</tspan></text>
+<rect x="230" y="88" width="231.0" height="22" fill="#7f8c8d"/>
+<text x="469.0" y="104" font-size="14" fill="#7f8c8d" font-weight="bold">21</text>
+<text x="218" y="147" text-anchor="end" font-size="14" fill="#2c3e50">Braun <tspan fill="#7f8c8d" font-size="12">(13 Dec 2026)</tspan></text>
+<rect x="230" y="132" width="242.0" height="22" fill="#7f8c8d"/>
+<text x="480.0" y="148" font-size="14" fill="#7f8c8d" font-weight="bold">22</text>
+<text x="218" y="191" text-anchor="end" font-size="14" fill="#2c3e50">Kim* <tspan fill="#7f8c8d" font-size="12">(27 Dec 2026)</tspan></text>
+<rect x="230" y="176" width="165.0" height="22" fill="#95a5a6"/>
+<text x="403.0" y="192" font-size="14" fill="#95a5a6" font-weight="bold">15</text>
+<text x="218" y="235" text-anchor="end" font-size="14" fill="#2c3e50">this note <tspan fill="#7f8c8d" font-size="12">(Dec 2026)</tspan></text>
+<rect x="230" y="220" width="44.0" height="22" fill="#c0392b"/>
+<text x="282.0" y="236" font-size="14" fill="#c0392b" font-weight="bold">4</text>
+<text x="380.0" y="282" text-anchor="middle" font-size="12" fill="#7f8c8d">* a Lean proof that two computer-checked statements imply 15.</text>
+</g></g></svg>
