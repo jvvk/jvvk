@@ -9,6 +9,20 @@ Each result is checked end to end in Lean 4.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/moscow-cats-five-to-eight"><img src="assets/moscow-cats-five-to-eight.svg" width="100%" alt="Splitting the powers of q into five to eight equal parts"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/moscow-cats-five-to-eight">Splitting the powers of q into five to eight equal parts</a></b><br>
+Can the numbers 1, q, q², …, qⁿ, for a real q between 0 and 1, be split into k groups with equal sums? A. Kushnir's olympiad problem and its solution in Kvant settle two to four groups, and Kvant called five or more open in 2025. Five to eight groups are possible: for five, take n = 779 and q = 0.8127…, a root of 1 − x³ − x⁵ − x⁷ + x¹⁰. The polynomials are known ones of small Mahler measure, one of them Lehmer's; the partitions are new. For nine or more groups q would need algebraic degree at least 15, the word must be longer than about k log k / log log k, and a minimal polynomial with boundedly many terms allows only finitely many k. Nine is still open.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/moscow-cats-five-to-eight/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/moscow-cats-five-to-eight/verify">code</a></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jvvk/mathematics/tree/main/half-append-runs"><img src="assets/half-append-runs.svg" width="100%" alt="How late can seven ones in a row first appear?"></a>
+<p><b><a href="https://github.com/jvvk/mathematics/tree/main/half-append-runs">How late can seven ones in a row first appear?</a></b><br>
+Start with 001 and keep appending the second half of the word: 00101, 00101101, and so on. Runs of one to six ones appear, the sixth at a position with 520 digits, and it has been open since 2014 whether runs of every length occur. A run of seven, if there is one, starts after position (3/2) to the power 2³⁰ + 2946, a number with more than 189 million digits; the earlier bound was 10⁴⁰⁶⁷⁷. The proof reduces runs to greedy expansions in the appended lengths and checks a billion steps of the orbit of 1 under x ↦ {3x/2} exactly. It is a lower bound only.<br>
+<sub><a href="https://github.com/jvvk/mathematics/tree/main/half-append-runs/paper">paper</a> · <a href="https://github.com/jvvk/mathematics/tree/main/half-append-runs/verify">code</a></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jvvk/mathematics/tree/main/recolouring-radius-grows"><img src="assets/recolouring-radius-grows.svg" width="100%" alt="Can an extra colour make recolouring slower from every start?"></a>
 <p><b><a href="https://github.com/jvvk/mathematics/tree/main/recolouring-radius-grows">Can an extra colour make recolouring slower from every start?</a></b><br>
 Recolour a graph one vertex at a time, keeping it properly coloured. With more colours one expects every colouring to be closer to every other. Cambie, Cames van Batenburg and Cranston asked in 2026 whether the radius of the recolouring graph can grow when a colour is added. It can: a path of 20 vertices with two extra vertices, one joined to each parity class, has radius at most 33 with three colours and at least 38 with four. The graph is Goel's; heights on the path show a fourth colour locks the path into three colours, and every colouring is then far from some other. Joined to cliques, the ratio is unbounded for every number of colours.<br>
